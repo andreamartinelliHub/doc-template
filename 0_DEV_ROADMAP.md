@@ -24,12 +24,14 @@
 
 P = problema (dati, dominio) · S = soluzione (codice, struttura, strumenti).
 
+Lo stato di una decisione viene dalla sua validazione: superata → **valida** · parziale o da fare → **da confermare** · non superata → **da rivedere**.
+
 | # | decisione | stato | prova |
 |---|---|---|---|
-| [P1](#p1) | <titolo> | valida / da confermare | [V1](3_VALIDAZIONE.md#v1) |
+| [P1](#p1) | <titolo> | valida / da confermare / da rivedere | [V1](3_VALIDAZIONE.md#v1) |
 
 <a id="p1"></a>
-### P1 · <titolo> · <AAAA-MM-GG> · <valida / da confermare>
+### P1 · <titolo> · <AAAA-MM-GG> · <valida / da confermare / da rivedere>
 - **Ipotesi:** <fatti e vincoli dati per buoni>
 - **Tesi:** <la scelta>
 - **Dimostrazione:** [V1](3_VALIDAZIONE.md#v1) <la prova in una riga>
