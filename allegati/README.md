@@ -1,4 +1,4 @@
- # Allegati
+# Allegati
 
 > **Per chi:** chi cerca il dettaglio · **Risponde a:** dove va il dettaglio che appesantirebbe una sezione?
 
