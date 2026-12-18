@@ -1,0 +1,4 @@
+# File che servono solo al repository: restano fuori dallo zip delle release.
+.github export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
