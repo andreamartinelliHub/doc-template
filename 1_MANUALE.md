@@ -1,6 +1,6 @@
 # Manuale
 
-> **Per chi:** chi usa · **Risponde a:** a cosa serve?, come si installa?, come si usa? · **Non contiene:** perché è fatto così (→ [DEV_ROADMAP](0_DEV_ROADMAP.md)), come è stato verificato (→ [VALIDAZIONE](3_VALIDAZIONE.md))
+> **Per chi:** chi usa · **Risponde a:** a cosa serve?, come si installa?, come si usa?, cosa faccio se non funziona? · **Non contiene:** perché è fatto così (→ [DEV_ROADMAP](0_DEV_ROADMAP.md)), come è stato verificato (→ [VALIDAZIONE](3_VALIDAZIONE.md))
 
 > Guida: è il documento principale. Chi lo legge deve poter usare la consegna senza aprire gli altri. Passi numerati, un comando per passo, sempre il risultato atteso.
 
@@ -48,3 +48,13 @@
 | output | cosa contiene | come si legge |
 |---|---|---|
 | <…> | <…> | <…> |
+
+## 5. Se qualcosa non va
+
+> Guida: i problemi dal più frequente, al massimo 5. Poi chi contattare se nessuna soluzione funziona.
+
+| sintomo | causa | soluzione |
+|---|---|---|
+| <…> | <…> | <…> |
+
+**Contatti:** <nomi, email, cosa allegare alla richiesta (es. il messaggio d'errore)>
