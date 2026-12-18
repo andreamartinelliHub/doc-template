@@ -1,6 +1,8 @@
 # Documentazione · <Nome progetto>
 
-<Una frase: cosa è il progetto.> Contatti: <nomi, email>.
+> Guida: questo è il template [doc-template](https://github.com/andreamartinelliHub/doc-template). Per usarlo scarica l'ultima [release](https://github.com/andreamartinelliHub/doc-template/releases), copia la cartella nel progetto come `DOC/`, togli `LICENSE` e compila i documenti. La riga di credito in [RATIONALE](RATIONALE.md) resta: la chiede la licenza.
+
+<Una frase: cosa è il progetto.> Contatti: [MANUALE §5](1_MANUALE.md#5-se-qualcosa-non-va).
 
 ## Chi legge cosa
 

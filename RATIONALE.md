@@ -1,5 +1,7 @@
 # Rationale
 
+Struttura basata su [doc-template](https://github.com/andreamartinelliHub/doc-template) <vX.Y.Z> di andreamartinelliHub, licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it), adattata a questo progetto.
+
 > **Per chi:** chi scrive o legge la documentazione · **Risponde a:** con quali regole è costruita? · **Non contiene:** il progetto (→ [PROGETTO](2_PROGETTO.md))
 
 **In breve:** template per documentazione composta da pochi documenti, uno per domanda e per pubblico: aiutano chi legge a orientarsi secondo le sue necessita'. Ognuno apre con la risposta e se necessario il dettaglio negli allegati. I file core sono compilati secondo le necessita' del progetto in cui questo folder e' inserito.
